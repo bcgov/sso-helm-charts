@@ -24,15 +24,15 @@ persistence:
 
 env:
   ENVIRONMENT_FRIENDLY_NAME:
-    value: 'SSO Gold Client Production Backup'
+    value: "SSO Gold Client Production Backup"
   ENVIRONMENT_NAME:
     value: eb75ad-prod
   WEBHOOK_URL:
     secure: true
 
   DAILY_BACKUPS:
-    value: '7'
+    value: "6"
   WEEKLY_BACKUPS:
-    value: '4'
+    value: "8"
   MONTHLY_BACKUPS:
-    value: '1'
+    value: "2"
